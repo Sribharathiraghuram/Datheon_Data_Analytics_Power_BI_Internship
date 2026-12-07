@@ -31,3 +31,6 @@ Each task folder contains its respective project files, documentation, and suppo
 This repository showcases practical work in data analytics, data visualization, business intelligence, and dashboard development.
 
 **Internship:** Datheon – Data Analytics & Power BI
+
+
+
